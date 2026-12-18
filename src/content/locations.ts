@@ -20,6 +20,11 @@ export const dhaLocations: DhaLocation[] = phases
   .filter((v): v is { phase: string; phaseNumber: number } => v !== null)
   .map((v) => ({ ...v, slug: `dha-phase-${v.phaseNumber}` }));
 
+// DHA Phase 7 is the same place as "DHA Valley" (confirmed by the client). The
+// property filters list it as "DHA Valley", so it never matches the numbered
+// pattern above; publish its page under the name people search for.
+dhaLocations.push({ phase: "DHA Phase 7", phaseNumber: 7, slug: "dha-phase-7" });
+
 export function getLocation(slug: string) {
   return dhaLocations.find((l) => l.slug === slug);
 }
@@ -31,6 +36,7 @@ export function getLocation(slug: string) {
  */
 export function phaseNumbersIn(text: string): number[] {
   const found = new Set<number>();
+  if (/dha\s*valley/i.test(text)) found.add(7);
   for (const match of text.matchAll(/phase\s*([\d\s&,]+)/gi)) {
     for (const part of match[1].split(/[^\d]+/)) {
       if (part) found.add(Number(part));
@@ -51,6 +57,9 @@ export function phaseNote(phaseNumber: number): string | null {
   }
   if (phaseNumber === 6) {
     return "Phase 6 is a newer, larger phase still developing in parts, also fronting the Islamabad Expressway, with more room for appreciation in sectors that are further along.";
+  }
+  if (phaseNumber === 7) {
+    return "DHA Phase 7 is also known as DHA Valley, and our listings there may be filed under either name.";
   }
   return null;
 }

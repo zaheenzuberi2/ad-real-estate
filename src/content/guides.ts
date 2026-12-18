@@ -809,6 +809,172 @@ export const guides: Guide[] = [
     relatedProperties: ["dha-phase-5-6-plots"],
     relatedAreas: ["dha-phase-5", "dha-phase-6"],
   },
+  {
+    slug: "marla-kanal-plot-sizes-dha-islamabad",
+    title: "5 Marla, 10 Marla or 1 Kanal: Choosing a Plot Size in DHA Islamabad-Rawalpindi",
+    metaTitle: "5 Marla, 10 Marla or 1 Kanal Plot in DHA Islamabad?",
+    description:
+      "How to choose between a 5 marla, 10 marla or 1 kanal plot in DHA Islamabad-Rawalpindi: what the units mean, what to weigh, and how to confirm the size you are buying.",
+    dek: "Most DHA plot searches start with a size, not a sector. Here is what marla and kanal mean, how to weigh one size against another, and how to make sure the plot you are paying for is the size on the paper.",
+    category: "Buying guide",
+    readingTime: "5 min read",
+    date: "2026-12-18",
+    dateLabel: "18 December 2026",
+    body: [
+      { type: "h2", text: "What marla and kanal mean" },
+      {
+        type: "p",
+        text: "Plots in DHA Islamabad-Rawalpindi are sold in marla and kanal. One kanal is 20 marla, so a 1 kanal plot is the same as 20 marla, and 10 marla is half a kanal. The units are simple to compare against each other. The trouble starts when you convert them to square feet or square yards, because the area of a marla is not the same everywhere in Pakistan.",
+      },
+      {
+        type: "p",
+        text: "Do not work from a conversion you found online. Ask for the plot's dimensions and covered-area rules in the DHA documents for that sector, and measure your budget against those, not against a generic marla figure.",
+      },
+      { type: "h2", text: "How to weigh one size against another" },
+      {
+        type: "ul",
+        items: [
+          "Budget. A larger plot costs more in total, and the cost of building on it rises with the area you build. Work out the total, plot plus construction, before you fall for a size.",
+          "What you want to build. A single family home, a house with a separate floor for relatives, or a plot you intend to hold as an investment need different amounts of land. Decide the use first.",
+          "Category. Within the same size, a corner, park-facing or boulevard plot is priced differently from a standard one. Compare plots of the same size and category, not size alone.",
+          "Sector and plot status. Two plots of the same size in different sectors, or one a file and one a possession plot, are not comparable on price. See our guide to what drives plot prices.",
+          "Resale. Smaller and mid-sized plots tend to have more buyers in the market at any time than very large ones, but this changes with the sector and the year, so ask an advisor who is transacting there now.",
+        ],
+      },
+      { type: "h2", text: "Check the size before you pay" },
+      {
+        type: "ol",
+        items: [
+          "Read the size on the allotment or transfer letter, not only on the dealer's listing.",
+          "Confirm the plot number, street and sector against the DHA record, so the size you were quoted belongs to the plot you are visiting.",
+          "Visit the plot and check it is the shape and category described. A park-facing or corner plot should be visibly so.",
+          "Ask what the building rules allow on a plot of that size in that sector, and confirm with DHA rather than relying on the seller's answer.",
+          "Get the size, plot number and category written into the agreement before any payment.",
+        ],
+      },
+      { type: "h2", text: "How we help" },
+      {
+        type: "p",
+        text: "Tell us the size you are considering and your budget and we will confirm what is actually available in that size, verify the file and the dues, and put every cost in writing before you commit. We deal in plots from 5 marla up to 1 kanal and above.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information. Plot dimensions, building rules and charges differ by sector and change over time, so confirm the specifics for any plot with DHA before you pay.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How many marla are in a kanal?",
+        a: "One kanal is 20 marla. So 10 marla is half a kanal and 5 marla is a quarter of a kanal.",
+      },
+      {
+        q: "How big is a 5 marla plot in DHA Islamabad?",
+        a: "The area of a marla is not the same across Pakistan, so do not rely on an online conversion. Ask for the plot's exact dimensions from the DHA record for that sector, and we can confirm them for a specific plot.",
+      },
+      {
+        q: "Which plot size is best for a first-time buyer in DHA?",
+        a: "It depends on your budget, the home you want to build and whether you plan to live there or hold it as an investment. Work out the combined cost of the plot and the construction first, then choose the size that fits it.",
+      },
+      {
+        q: "Is a bigger plot always a better investment?",
+        a: "Not automatically. A larger plot costs more up front and may have fewer buyers when you sell. Sector, category and the state of the market matter as much as size, so ask an advisor who is active in that sector.",
+      },
+      {
+        q: "How do I confirm the size of the plot I am buying?",
+        a: "Check the size on the allotment or transfer letter, match the plot number and street against the DHA record, visit the plot, and get the size written into the agreement before you pay.",
+      },
+    ],
+    relatedProperties: ["dha-phase-5-6-plots"],
+    relatedAreas: ["dha-phase-5", "dha-phase-6", "dha-phase-7"],
+  },
+  {
+    slug: "buying-a-house-in-dha-islamabad",
+    title: "Buying a House in DHA Islamabad-Rawalpindi: What to Check Before You Pay",
+    metaTitle: "Buying a House in DHA Islamabad: What to Check",
+    description:
+      "Buying a house in DHA Islamabad-Rawalpindi? The ownership, dues, construction and transfer checks to run before you pay, and the red flags to walk away from.",
+    dek: "A house in DHA comes with a plot, a building and a history. Each can hide a problem, and a good viewing only covers the building. Here is what to check before you put money down.",
+    category: "Buying guide",
+    readingTime: "6 min read",
+    date: "2026-12-18",
+    dateLabel: "18 December 2026",
+    body: [
+      { type: "h2", text: "A house is three things to verify" },
+      {
+        type: "p",
+        text: "When you buy a house you are buying the plot it stands on, the building on it, and the right to transfer both into your name. Most buyers inspect the building and trust the rest. The expensive mistakes are usually in the plot and the transfer.",
+      },
+      { type: "h2", text: "The plot and the paperwork" },
+      {
+        type: "ol",
+        items: [
+          "Ask who the registered owner is and see the allotment or transfer documents in that person's name. If the seller is not the registered owner, find out why before anything else.",
+          "Confirm with DHA that the plot has no outstanding dues, and ask for a current No Demand Certificate (NDC).",
+          "Confirm the plot number, street and sector against the DHA record, so the house you viewed is the plot the papers describe.",
+          "Check whether the plot is held on a transferable basis in that sector, and what the transfer will involve. This varies by sector, so confirm it with DHA.",
+          "If the house has been rented out, ask about the tenants and when they will leave, and get that in writing.",
+        ],
+      },
+      { type: "h2", text: "The building" },
+      {
+        type: "ul",
+        items: [
+          "Ask whether the construction was approved by DHA, and confirm it with DHA rather than taking the seller's word. Unapproved extensions can cause problems at transfer or later.",
+          "Look for signs of damp, cracks and poor finishing, and have someone who understands construction look at anything that worries you.",
+          "Check that electricity, gas and water are connected in the seller's name and that no bills are outstanding.",
+          "Ask what is included in the price: fittings, fixtures, appliances and any furniture.",
+        ],
+      },
+      { type: "h2", text: "Price and costs" },
+      {
+        type: "p",
+        text: "House prices in DHA Islamabad-Rawalpindi depend on the phase and sector, the plot size and category, the age and condition of the building, and the market at the time, so we will not quote a figure here. Compare houses of the same phase, plot size and condition, not asking prices across different sectors. Ask for the full cost of the transfer, including fees and taxes, in writing before you agree to anything.",
+      },
+      { type: "h2", text: "Red flags" },
+      {
+        type: "ul",
+        items: [
+          "A price well below comparable houses in the same sector with no clear reason.",
+          "A seller who cannot or will not show ownership documents.",
+          "Pressure to pay a token amount today because someone else is about to buy.",
+          "Vague answers about dues, the NDC or whether the construction was approved.",
+          "A request for cash payments, or for payment to anyone other than the registered owner.",
+        ],
+      },
+      { type: "h2", text: "How we help" },
+      {
+        type: "p",
+        text: "We verify the seller, the dues and the plot against the DHA record before you commit, check the construction status, put all costs in writing, and manage the transfer through to completion. Tell us the phase and budget you have in mind and we will tell you what we would check on a specific house.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information. Procedures, fees and rules change over time and differ by sector, so confirm current requirements with DHA or an advisor before you pay.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What documents do I need to buy a house in DHA Islamabad?",
+        a: "You will need the seller's ownership documents for the plot, a current No Demand Certificate, your CNIC, and the DHA transfer paperwork. Requirements can vary, so confirm the list with DHA or an advisor for the specific house.",
+      },
+      {
+        q: "How do I check a house in DHA has no outstanding dues?",
+        a: "Ask the seller for a current No Demand Certificate and confirm the plot's dues directly with DHA. Also check that utility bills are cleared.",
+      },
+      {
+        q: "Is it safe to buy a house in DHA through a dealer?",
+        a: "It can be, if you verify the seller and the documents yourself or through an agency you trust, pay by traceable bank transfer and get the costs in writing. Our guide to choosing a property dealer covers what to check.",
+      },
+      {
+        q: "Do I need to check whether the construction was approved?",
+        a: "Yes. Ask the seller and confirm it with DHA. Work built without approval can cause problems when you transfer or sell the house later.",
+      },
+      {
+        q: "Can you find houses in a specific DHA phase for me?",
+        a: "Yes. Tell us the phase, budget and what you want, and we will check current availability and verify any house before you commit.",
+      },
+    ],
+    relatedAreas: ["dha-phase-1", "dha-phase-2", "dha-phase-4", "dha-phase-5"],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

@@ -57,17 +57,21 @@ type MetaProperty = NonNullable<Awaited<ReturnType<typeof getProperty>>>;
 
 const squash = (s: string) => s.replace(/\s+/g, " ").trim();
 
+// "DHA Valley" is DHA Phase 7 (same place); buyers search the phase number.
+const phaseName = (p: MetaProperty) => (p.phase === "DHA Valley" ? "DHA Phase 7" : p.phase);
+
 /** Title for listings with no hand-written metaTitle (anything added through
  *  Studio). Avoids repeating "for sale" or the phase the title already names. */
 function fallbackTitle(p: MetaProperty): string {
   const base = squash(p.title).replace(/[.,:;\s]+$/, "");
   const type = squash(p.propertyType ?? "");
-  const mentionsPhase = base.toLowerCase().includes(p.phase.toLowerCase());
+  const phase = phaseName(p);
+  const mentionsPhase = base.toLowerCase().includes(phase.toLowerCase());
   const forSale = !/sold/i.test(p.status);
-  if (/for sale/i.test(base)) return mentionsPhase ? base : `${base}, ${p.phase}`;
+  if (/for sale/i.test(base)) return mentionsPhase ? base : `${base}, ${phase}`;
   const label = type ? `${type}${forSale ? " for Sale" : ""}` : forSale ? "Property for Sale" : "";
-  if (!label) return mentionsPhase ? base : `${base}, ${p.phase}`;
-  return mentionsPhase ? `${base}: ${label}` : `${base}: ${label} in ${p.phase}`;
+  if (!label) return mentionsPhase ? base : `${base}, ${phase}`;
+  return mentionsPhase ? `${base}: ${label}` : `${base}: ${label} in ${phase}`;
 }
 
 /** Meta description for listings with no hand-written one: strips stray line
@@ -77,7 +81,8 @@ function fallbackDescription(p: MetaProperty): string {
   if (clean.length >= 110) return clean;
   const type = squash(p.propertyType ?? "").toLowerCase() || "property";
   const size = p.sizes[0] ? `${squash(p.sizes[0])} ` : "";
-  const intro = `${size}${type} for sale in ${p.phase}, Islamabad.`;
+  const where = p.phase === "DHA Valley" ? "DHA Phase 7 (DHA Valley)" : p.phase;
+  const intro = `${size}${type} for sale in ${where}, Islamabad.`;
   const text = [/for sale/i.test(clean) ? "" : intro, clean, "Call AD Real Estate for a guided site visit."]
     .filter(Boolean)
     .join(" ");
