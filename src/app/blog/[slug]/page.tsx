@@ -8,8 +8,9 @@ import { Icon } from "@/components/ui/Icon";
 import { Button } from "@/components/ui/Button";
 import { ArticleBlock } from "@/components/ui/ArticleBlocks";
 
-export const revalidate = 3600;
-
+// No `revalidate` here: the root layout reads headers(), so this route cannot be
+// statically regenerated. With ISR on, any post published after the last deploy
+// failed with DYNAMIC_SERVER_USAGE (500) until the next build.
 export async function generateStaticParams() {
   return (await getPosts()).map((p) => ({ slug: p.slug }));
 }
