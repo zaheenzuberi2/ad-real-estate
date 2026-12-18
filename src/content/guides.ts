@@ -975,6 +975,232 @@ export const guides: Guide[] = [
     ],
     relatedAreas: ["dha-phase-1", "dha-phase-2", "dha-phase-4", "dha-phase-5"],
   },
+  {
+    slug: "buying-a-commercial-plot-in-dha-islamabad",
+    title: "Buying a Commercial Plot in DHA Islamabad-Rawalpindi: What to Check",
+    metaTitle: "Commercial Plot in DHA Islamabad: What to Check",
+    description:
+      "Thinking of buying a commercial plot in DHA Islamabad-Rawalpindi? The category, dues, title and transfer checks to run before you pay, and the mistakes to avoid.",
+    dek: "A commercial plot is bought for what you can do on it, not only for where it sits. Here is what to confirm about the plot's category, its paperwork and its transfer before you commit.",
+    category: "Buying guide",
+    readingTime: "5 min read",
+    date: "2026-12-18",
+    dateLabel: "18 December 2026",
+    body: [
+      { type: "h2", text: "Start with what you want to do on the plot" },
+      {
+        type: "p",
+        text: "A residential plot is judged on size, sector and price. A commercial plot has one more question that decides everything else: what are you allowed to build and run on it? Permitted use is set by DHA for each sector and can differ by phase, so a plot that suits one business may not suit another. Decide what you want to build first, then check the plot against it.",
+      },
+      { type: "h2", text: "What to confirm before you pay" },
+      {
+        type: "ol",
+        items: [
+          "The plot's commercial category and permitted use in that sector, confirmed with DHA and not only by the seller.",
+          "The registered owner, with the allotment or transfer documents in that person's name.",
+          "That there are no outstanding development or transfer dues on the file, and a current No Demand Certificate.",
+          "The plot's exact location, such as a main boulevard, a corner or an inner street, and that it matches the paperwork. Location is a large part of the price of a commercial plot.",
+          "Whether it is a file or a possession plot, and whether the sector is currently transferable.",
+          "The building rules for that plot, including the permitted covered area and height, confirmed with DHA before you plan a design.",
+        ],
+      },
+      { type: "h2", text: "Costs to ask about" },
+      {
+        type: "p",
+        text: "Commercial plots can carry different transfer charges and taxes from residential ones, and the rates are set by DHA and the tax authorities and change over time. Ask for the full cost of the transfer in writing before you agree to anything, and confirm the current figures with DHA or an advisor.",
+      },
+      { type: "h2", text: "Common mistakes" },
+      {
+        type: "ul",
+        items: [
+          "Paying for a plot on the strength of its location without checking that your intended business is allowed there.",
+          "Comparing the price of a boulevard plot with an inner-street plot as if they were the same thing.",
+          "Skipping the dues check because the seller says the file is clean.",
+          "Agreeing a price verbally and leaving the plot details and category out of the written agreement.",
+        ],
+      },
+      { type: "h2", text: "How we help" },
+      {
+        type: "p",
+        text: "We source and verify commercial plots across DHA Islamabad-Rawalpindi on request. Before you commit we confirm the title, the dues and the plot's commercial category, put the costs in writing and manage the transfer. Tell us the use you have in mind and your budget, and we will check what is currently available.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information. Permitted use, building rules and charges vary by sector and change over time, so confirm the specifics for any plot with DHA before you pay.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Are there commercial plots for sale in DHA Islamabad-Rawalpindi?",
+        a: "Yes, across several phases, though they are not always listed publicly. Tell us what you want to build and your budget, and we will check current availability.",
+      },
+      {
+        q: "What should I check before buying a commercial plot in DHA?",
+        a: "The plot's commercial category and permitted use in that sector, the registered owner, that there are no outstanding dues, the exact location and whether it is a file or a possession plot. Confirm each with DHA, not only with the seller.",
+      },
+      {
+        q: "Can I run any business on a commercial plot in DHA?",
+        a: "Not necessarily. Permitted use is set by DHA for each sector and can differ by phase, so confirm that your intended business is allowed on the specific plot before you pay.",
+      },
+      {
+        q: "Are transfer costs different for a commercial plot?",
+        a: "They can be. Rates are set by DHA and the tax authorities and change over time, so ask for the full cost in writing and confirm the current figures before you sign.",
+      },
+      {
+        q: "Can overseas Pakistanis buy a commercial plot in DHA?",
+        a: "Yes. We handle guided visits, verification and the transfer on your behalf and report back with photos and documents at each step.",
+      },
+    ],
+    relatedAreas: ["dha-phase-2", "dha-phase-3", "dha-phase-6"],
+  },
+  {
+    slug: "dha-islamabad-vs-dha-rawalpindi",
+    title: "DHA Islamabad or DHA Rawalpindi? What the Two Names Mean",
+    metaTitle: "DHA Islamabad vs DHA Rawalpindi: What It Means",
+    description:
+      "Searching for a plot or house in DHA Rawalpindi or DHA Islamabad? How the two names are used, and why you should go by phase and sector when you compare.",
+    dek: "Buyers search for DHA Islamabad and DHA Rawalpindi as if they were two places. In practice the names are used loosely, and what actually matters is the phase and the sector. Here is how to read both.",
+    category: "Buying guide",
+    readingTime: "4 min read",
+    date: "2026-12-18",
+    dateLabel: "18 December 2026",
+    body: [
+      { type: "h2", text: "Why you see both names" },
+      {
+        type: "p",
+        text: "People searching for property in this DHA use the name of whichever city they think of first. Some say DHA Islamabad, some say DHA Rawalpindi, and listings use both. We write DHA Islamabad-Rawalpindi because the community serves and sits between the two cities. The name a seller or a listing uses tells you little about the specific plot.",
+      },
+      { type: "h2", text: "What to go by instead" },
+      {
+        type: "p",
+        text: "Two plots with the same city name in the listing can be very different. What decides value, development and how easily a plot transfers is the phase, the sector and the plot's category. Always ask which phase and sector a plot is in, and confirm it against the DHA record.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The phase, for example Phase 1, 4, 5 or 6, and the sector within it.",
+          "Whether the sector is developed and whether possession has been handed over.",
+          "Whether the plot is a file or a possession plot, and whether the sector is currently transferable.",
+          "The plot's size and category, such as corner, park-facing or boulevard.",
+        ],
+      },
+      { type: "h2", text: "Comparing like with like" },
+      {
+        type: "p",
+        text: "When you compare an offer described as DHA Rawalpindi with one described as DHA Islamabad, do not compare the city labels. Compare phase against phase, sector against sector and size against size. Our guides on Phase 5 versus Phase 6 and on what drives plot prices explain how to do that.",
+      },
+      { type: "h2", text: "How we help" },
+      {
+        type: "p",
+        text: "We work across the phases of DHA Islamabad-Rawalpindi. Tell us the phase, size and budget you have in mind and we will check what is available, verify the file and the dues, and manage the transfer.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information. Confirm the details of any plot or house with DHA before you pay.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is DHA Rawalpindi the same as DHA Islamabad?",
+        a: "The names are used loosely for the same community, which sits between the two cities, and we call it DHA Islamabad-Rawalpindi. Go by the phase and the sector of a plot, and confirm them with DHA, not by the city name in a listing.",
+      },
+      {
+        q: "Which is better, DHA Islamabad or DHA Rawalpindi?",
+        a: "That is the wrong comparison. Compare specific phases and sectors on development status, possession, transfer status and price, because they differ far more from one another than the city labels do.",
+      },
+      {
+        q: "How do I find a plot in DHA Rawalpindi?",
+        a: "Tell us the phase, size and budget you have in mind and we will check what is available across DHA Islamabad-Rawalpindi and verify the file before you commit.",
+      },
+      {
+        q: "Do plot prices differ between DHA Islamabad and DHA Rawalpindi?",
+        a: "Prices depend on the phase, sector, size, category and plot status rather than the city label. An advisor who is active in the sector can tell you where comparable plots are trading.",
+      },
+    ],
+    relatedAreas: ["dha-phase-1", "dha-phase-2", "dha-phase-4", "dha-phase-5"],
+  },
+  {
+    slug: "file-vs-possession-plot-dha-islamabad",
+    title: "File or Possession Plot in DHA Islamabad-Rawalpindi: Which Should You Buy?",
+    metaTitle: "File vs Possession Plot in DHA Islamabad",
+    description:
+      "File or possession plot in DHA Islamabad-Rawalpindi? What each one is, who it suits, the risks of each and the questions to ask before you pay.",
+    dek: "The word plot hides two different things in DHA. A file is a claim on a future plot. A possession plot is the plot itself. Here is how to tell them apart and choose the one that fits you.",
+    category: "Buying guide",
+    readingTime: "5 min read",
+    date: "2026-12-18",
+    dateLabel: "18 December 2026",
+    body: [
+      { type: "h2", text: "What a file is" },
+      {
+        type: "p",
+        text: "A file is an allotment that has not yet been physically handed over to the holder. You own the right to a plot, not the plot you can stand on. A file is cheaper than a developed plot and is easy to resell, but its value depends on two things you do not control: that the paperwork is clean, and that the sector is, or becomes, transferable.",
+      },
+      { type: "h2", text: "What a possession plot is" },
+      {
+        type: "p",
+        text: "A possession plot is a developed plot at a known location that you can visit, measure and build on. It costs more than a file, and there is far less that can go wrong, because what you are buying is physically there.",
+      },
+      { type: "h2", text: "Which one suits you" },
+      {
+        type: "ul",
+        items: [
+          "A file suits an investor who is comfortable holding through development and watching transfer rules, and who wants a lower entry price.",
+          "A possession plot suits a buyer who wants certainty now, or who plans to build.",
+          "An overseas buyer who wants little to manage from abroad often prefers a developed sector with possession, so there is less uncertainty to follow.",
+        ],
+      },
+      { type: "h2", text: "Questions to ask before you pay" },
+      {
+        type: "ol",
+        items: [
+          "Is this a file or a possession plot, and where is that written in the documents?",
+          "Is the sector developed, and has possession been handed over?",
+          "Is the plot transferable now, and what does DHA say about the sector's transfer status?",
+          "Are the development charges paid, and is there a current No Demand Certificate?",
+          "Do the plot number, size and category on the paper match the plot, if it can be visited?",
+        ],
+      },
+      { type: "h2", text: "The mistakes to avoid" },
+      {
+        type: "ul",
+        items: [
+          "Buying a file in a sector that is not yet transferable, then paying to hold it for years.",
+          "Paying the seller in full before DHA has verified the file.",
+          "Assuming a file can be built on. Confirm the possession status before you plan construction.",
+        ],
+      },
+      { type: "h2", text: "How we help" },
+      {
+        type: "p",
+        text: "We confirm whether a plot is a file or a possession plot, check the dues and the sector's transfer status with DHA, and put the costs in writing before a client commits. For the full process, see our guide to buying a plot in DHA Islamabad-Rawalpindi.",
+      },
+      {
+        type: "p",
+        text: "This guide is general information. Sector status and transfer rules change over time, so confirm them with DHA before you pay.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the difference between a file and a possession plot in DHA?",
+        a: "A file is an allotment that has not yet been physically handed over, so you hold the right to a plot. A possession plot is a developed plot you can visit and build on. A file is cheaper, a possession plot is more certain.",
+      },
+      {
+        q: "Is a file or a possession plot a better investment?",
+        a: "Neither is better in the abstract. A clean file in a transferable sector suits an investor who can hold. A possession plot suits a buyer who wants certainty or plans to build.",
+      },
+      {
+        q: "Can I build on a file?",
+        a: "Not until possession is handed over for that plot. Confirm the possession status of the specific sector with DHA before you plan any construction.",
+      },
+      {
+        q: "How do I know whether my plot is a file or a possession plot?",
+        a: "Check the documents, and confirm with DHA whether the sector is developed and whether possession has been handed over. We can check this for a specific plot.",
+      },
+    ],
+    relatedProperties: ["dha-phase-5-6-plots"],
+    relatedAreas: ["dha-phase-5", "dha-phase-6"],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
